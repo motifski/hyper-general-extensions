@@ -1,0 +1,127 @@
+{
+  "category": {
+    "kind": "category",
+    "id": "political_change",
+    "title": "Political Change"
+  },
+  "values": [
+    {
+      "kind": "value",
+      "id": "reformism",
+      "category": "political_change",
+      "name": "Reformism",
+      "definition": "The pursuit of political and social change through gradual reforms within existing institutions and systems.",
+      "source": ""
+    },
+    {
+      "kind": "value",
+      "id": "revolution",
+      "category": "political_change",
+      "name": "Revolution",
+      "definition": "The pursuit of fundamental transformation or replacement of an existing political, economic, or social order.",
+      "source": ""
+    },
+    {
+      "kind": "value",
+      "id": "insurrectionism",
+      "category": "political_change",
+      "name": "Insurrectionism",
+      "definition": "The belief that organized uprisings or rebellions against established political authority can serve as a means of political change.",
+      "source": ""
+    },
+    {
+      "kind": "value",
+      "id": "terrorism",
+      "category": "political_change",
+      "name": "Terrorism",
+      "definition": "The use of violence against civilians or other noncombatants to intimidate populations or coerce political authorities in pursuit of ideological objectives.",
+      "source": ""
+    },
+    {
+      "kind": "value",
+      "id": "electoralism",
+      "category": "political_change",
+      "name": "Electoralism",
+      "definition": "The view that elections, political parties, and representative institutions are the primary means of achieving political change.",
+      "source": ""
+    },
+    {
+      "kind": "value",
+      "id": "general_strike",
+      "category": "political_change",
+      "name": "The General Strike",
+      "definition": "A coordinated mass work stoppage across industries or sectors, used as collective pressure to pursue political or economic transformation.",
+      "source": ""
+    }
+  ],
+  "questions": {
+    "kind": "questions",
+    "category": "political_change",
+    "questions": [
+      {
+        "id": "pc_q1",
+        "text": "Which broad approach to political change do you favor?",
+        "options": [
+          {
+            "text": "Gradual change through existing institutions",
+            "next": "pc_q2"
+          },
+          {
+            "text": "Mass collective action and disruption outside conventional institutions",
+            "next": "pc_q3"
+          },
+          {
+            "text": "Using violence against civilians to intimidate populations or coerce political authorities",
+            "next": "terrorism"
+          }
+        ]
+      },
+      {
+        "id": "pc_q2",
+        "text": "How should existing political institutions primarily be used to achieve change?",
+        "options": [
+          {
+            "text": "Elections, political parties, and representative government",
+            "next": "electoralism"
+          },
+          {
+            "text": "Gradual legislative, institutional, and policy reforms",
+            "next": "reformism"
+          }
+        ]
+      },
+      {
+        "id": "pc_q3",
+        "text": "What form should mass collective action primarily take?",
+        "options": [
+          {
+            "text": "Coordinated work stoppages across industries and sectors",
+            "next": "general_strike"
+          },
+          {
+            "text": "Fundamental transformation of the existing political and economic order",
+            "next": "revolution"
+          },
+          {
+            "text": "An organized uprising or rebellion against established authority",
+            "next": "pc_q4"
+          }
+        ]
+      },
+      {
+        "id": "pc_q4",
+        "text": "What should be the primary political purpose of an uprising?",
+        "options": [
+          {
+            "text": "The uprising itself is the central means of challenging established authority",
+            "next": "insurrectionism"
+          },
+          {
+            "text": "The uprising contributes to a broader transformation of the political and economic order",
+            "next": "revolution"
+          }
+        ]
+      }
+    ]
+  }
+}
